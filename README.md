@@ -1,6 +1,6 @@
-# MiTV Web 1.3.7
+# MiTV Web 1.3.8
 
-[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.3.7)
+[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.3.8)
 
 Trang web cung cấp ứng dụng Windows và hướng dẫn kết nối. Các lệnh cài đặt chỉ chạy từ trang điều khiển trên thiết bị đang mở MiTV Web.
 
@@ -13,12 +13,18 @@ Trang web cung cấp ứng dụng Windows và hướng dẫn kết nối. Các l
 
 Khi nâng cấp, đợi tác vụ hoàn tất rồi thoát phiên bản cũ trước khi mở bản mới. Trên Windows, nhấp chuột phải vào biểu tượng MiTV Web cạnh đồng hồ rồi chọn **Thoát MiTV Web**.
 
+## Phản chiếu màn hình
+
+Trong trang điều khiển, kết nối TV và bật **Phản chiếu màn hình** ở mục **Tổng quan**. Khung xem hỗ trợ phóng to toàn màn hình trên trình duyệt tương thích. Nếu không nhận được video, ứng dụng tự chuyển sang cập nhật từng ảnh.
+
+Ứng dụng chỉ truyền hình ảnh về thiết bị đang điều khiển, không thu âm hay lưu bản ghi. Một số nội dung được bảo vệ có thể hiện màu đen. Nhấn **Tắt** hoặc gạt lại công tắc để dừng. Khi rời mục Tổng quan, chuyển sang tab khác hoặc đổi TV, bạn cần bật lại công tắc nếu muốn xem tiếp.
+
 ## Kiểm tra bản tải xuống
 
-Bản Windows 1.3.7 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
+Bản Windows 1.3.8 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
 
 ```
-76127774AB88731FA80F58AE8378763CB9D58D0419D4AD631AC8D45C259298C3
+EF79CBA2D7628D8CF63CDE0165F7699B729877B3258F1CE104BC4E7DDA9BE478
 ```
 
 Vann Cuong · 0969 589 297
