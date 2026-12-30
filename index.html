@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>MiTV Tools · Mô phỏng</title>
+  <link rel="icon" type="image/png" href="./mitv-icon.png">
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./app.css">
+  <script src="./lucide.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap topbar">
+      <a href="#home" class="wordmark" aria-label="MiTV Tools, trang chủ">
+        <span class="brand-mark"><i data-lucide="tv-minimal"></i></span>MiTV Tools
+      </a>
+      <nav aria-label="Điều hướng">
+        <a href="#home" data-tab="home" aria-current="page"><i data-lucide="layout-dashboard"></i>Tổng quan</a>
+        <a href="#resources" data-tab="resources"><i data-lucide="package"></i>Tài nguyên</a>
+        <a href="#history" data-tab="history"><i data-lucide="scroll-text"></i>Nhật ký</a>
+      </nav>
+      <div class="head-actions">
+        <input id="demo" type="checkbox" checked hidden disabled>
+        <button id="useReal" class="button neutral" type="button">Dùng TV thật</button>
+        <span class="divider"></span>
+        <button id="help" class="icon-btn" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng"><i data-lucide="circle-help"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="offline" class="offline" role="alert" hidden>
+      <span id="networkError">Đang kết nối lại với dịch vụ MiTV…</span>
+      <button class="link" id="reload">Tải lại</button>
+    </div>
+
+    <section id="home" class="page">
+      <div class="hero">
+        <div class="art" aria-hidden="true"><div class="waves"></div><img src="./tv.png" width="1536" height="1024" alt=""></div>
+        <div class="hero-content">
+          <div class="badge" id="deviceStatus"><span></span><strong>Chưa kết nối</strong></div>
+          <h1 id="heroTitle">Kết nối TV</h1>
+          <p id="heroText">Đảm bảo thiết bị của bạn và TV dùng chung mạng Wi-Fi.</p>
+          <form id="connectForm" autocomplete="off">
+            <label class="ip-field"><i data-lucide="monitor"></i><input aria-label="Địa chỉ IP của TV" placeholder="Nhập địa chỉ IP của TV" id="address" spellcheck="false" inputmode="url" maxlength="32"></label>
+            <button class="button primary" id="connect" type="submit"><i data-lucide="plug-zap"></i>Kết nối</button>
+            <button class="button neutral" id="scan" type="button"><i data-lucide="radar"></i><span>Tìm TV</span></button>
+          </form>
+          <div class="connected-actions" id="connectedActions" hidden>
+            <button id="info" class="button primary"><i data-lucide="info"></i>Thông tin TV</button>
+            <button id="switchDevice" class="button neutral"><i data-lucide="arrow-left-right"></i>Đổi TV</button>
+            <button id="reboot" class="button neutral square" title="Khởi động lại TV" aria-label="Khởi động lại TV"><i data-lucide="power"></i></button>
+          </div>
+          <p id="connectionHelp" class="feedback" role="status" hidden></p>
+        </div>
+      </div>
+      <section id="results" class="panel results" aria-label="TV tìm thấy" hidden>
+        <div class="row"><h2>Chọn TV mẫu</h2><button class="icon-btn" aria-label="Đóng kết quả" id="closeResults"><i data-lucide="x"></i></button></div>
+        <div id="candidates"></div>
+      </section>
+
+      <div class="dashboard">
+        <section class="panel tasks">
+          <div class="row title-row"><h2>Tác vụ cài đặt</h2><button class="link" id="selectAll">Bỏ chọn tất cả</button></div>
+          <div id="choices">
+            <label class="choice"><span class="tile orange"><i data-lucide="panels-top-left"></i></span>
+              <span><b>Projectivy Launcher</b><small>Cài và đặt làm màn hình chính</small></span>
+              <input type="checkbox" value="launcher" checked></label>
+            <label class="choice"><span class="tile violet"><i data-lucide="package-minus"></i></span>
+              <span><b>Tắt ứng dụng gốc</b><small>Ứng dụng Xiaomi trong danh sách</small></span>
+              <input type="checkbox" value="debloat" checked></label>
+            <label class="choice"><span class="tile blue"><i data-lucide="blocks"></i></span>
+              <span><b>Cài APK bổ sung</b><small>YouTube, VXM Store và 4 ứng dụng khác</small></span>
+              <input type="checkbox" value="apps" checked></label>
+            <label class="choice"><span class="tile mint"><i data-lucide="folder-down"></i></span>
+              <span><b>Chép dữ liệu</b><small>Hình nền và cấu hình Projectivy</small></span>
+              <input type="checkbox" value="data" checked></label>
+            <label class="choice"><span class="tile gold"><i data-lucide="languages"></i></span>
+              <span><b>Việt hóa và cấu hình</b><small>Ngôn ngữ, múi giờ và bàn phím</small></span>
+              <input type="checkbox" value="settings" checked></label>
+          </div>
+          <label class="toggle reboot-pref"><i data-lucide="rotate-cw"></i><span>Khởi động lại TV khi hoàn tất</span><input type="checkbox" id="autoReboot" role="switch" checked></label>
+        </section>
+
+        <div class="side">
+          <section class="panel progress" id="progress">
+            <div class="row"><h2>Tiến trình cài đặt</h2><span class="time"><i data-lucide="timer"></i><span id="elapsed">00:00</span></span></div>
+            <div class="row percent"><strong id="percent">0%</strong><span id="count">0/5 tác vụ hoàn tất</span></div>
+            <progress value="0" max="100" id="meter" aria-label="Tiến trình cài đặt"></progress>
+            <p id="taskStatus" role="status">Kết nối TV để bắt đầu cài đặt.</p>
+            <button id="start" class="button primary wide"><i data-lucide="play"></i><span>Chạy mô phỏng</span></button>
+          </section>
+          <section class="panel feed">
+            <div class="row"><h2>Hoạt động gần đây</h2><a href="#history" class="link">Xem tất cả<i data-lucide="arrow-up-right"></i></a></div>
+            <ul class="events" id="recent"></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="page" hidden>
+      <div class="page-heading"><div><h1>Tài nguyên</h1><p>Đây là tệp mẫu trong trình duyệt.</p></div>
+        <div class="actions"><button id="inspect" class="button neutral"><i data-lucide="refresh-cw"></i>Kiểm tra</button><button id="download" class="button primary"><i data-lucide="download"></i>Tải tệp mẫu</button></div>
+      </div>
+      <section class="panel">
+        <div class="row"><h2 id="assetStatus">Tệp đã tải</h2><button class="link danger" id="clear"><i data-lucide="trash-2"></i>Xóa bộ đệm</button></div>
+        <progress value="0" max="9" id="assetMeter" aria-label="Số tệp sẵn sàng"></progress>
+        <p id="assetFeedback" class="hint" role="status"></p>
+        <ul id="assetList"></ul>
+      </section>
+    </section>
+
+    <section id="history" class="page" hidden>
+      <div class="page-heading"><div><h1>Nhật ký</h1><p>Các thao tác mô phỏng trong phiên thử này.</p></div>
+        <div class="actions"><button id="saveLog" class="button neutral"><i data-lucide="download"></i>Lưu nhật ký</button></div>
+      </div>
+      <section class="panel">
+        <div class="row log-controls">
+          <div class="segments"><button id="showSession" aria-pressed="true">Phiên này</button><button id="showApk" aria-pressed="false">Cài APK</button></div>
+          <button id="refreshLog" class="link" hidden><i data-lucide="refresh-cw"></i>Làm mới</button>
+        </div>
+        <p id="logInfo" class="hint"></p>
+        <ul class="events" id="sessionList"></ul><pre id="apkList" hidden></pre>
+      </section>
+    </section>
+    <footer><span>MiTV Tools <b>v1.3.6</b> <em>·</em> <span id="platform">Web</span></span><span>Vann Cuong <em>·</em> <a href="tel:0969589297">0969 589 297</a></span></footer>
+  </main>
+
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <div class="row"><h2 id="modalTitle"></h2><button class="icon-btn" id="dismiss" aria-label="Đóng"><i data-lucide="x"></i></button></div>
+    <div id="modalContent"></div>
+    <div class="dialog-actions"><button id="cancel" class="button neutral">Quay lại</button><button id="confirm" class="button primary">Xác nhận</button></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
