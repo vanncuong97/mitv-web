@@ -1,6 +1,6 @@
-# MiTV Web 1.7.0
+# MiTV Web 1.7.1
 
-[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.7.0)
+[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.7.1)
 
 MiTV Web là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Bạn chọn TV và xác nhận các tác vụ trong trang điều khiển trên máy của mình.
 
@@ -59,14 +59,14 @@ Có thể chọn riêng các mức từ 480p đến 4K, 15 đến 60 FPS và 1 �
 
 Ứng dụng Windows sử dụng ADB 37.0.4, scrcpy 5.2, FFmpeg và libusb. Mở **Giấy phép phần mềm** từ biểu tượng gần đồng hồ để xem thông tin bản quyền. Có thể [tải mã nguồn scrcpy và các thư viện](https://vanncuong97.github.io/mitv-web/MiTV-sources.zip) riêng. Người sử dụng chỉ cần tệp EXE.
 
-Biểu tượng Mi thuộc về Xiaomi. [Nguồn biểu tượng](https://commons.wikimedia.org/wiki/File:Xiaomi_logo_%282021-%29.svg).
+Giao diện dùng [biểu tượng Mi](https://commons.wikimedia.org/wiki/File:Xiaomi_logo_%282021-%29.svg) và phông [MiSans Latin](https://hyperos.mi.com/font/en/download/) của Xiaomi.
 
 ## Kiểm tra bản tải xuống
 
-Bản Windows 1.7.0 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
+Bản Windows 1.7.1 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
 
 ```
-A8AC706F98DA30FE415268BDA74587A86337C4EFAAC4AE79885475A95F96D9F1
+65D728840938FBBC046D51F38943FAEDDFFA74C4F79CD52210DBEA5BF2372777
 ```
 
 Vann Cuong · 0969 589 297

@@ -24,3 +24,23 @@ byId('android').addEventListener('click', () => showGuide(true));
 byId('windows').addEventListener('click', () => showGuide(false));
 showGuide(/Android/i.test(navigator.userAgent));
 window.lucide?.createIcons({attrs: {'aria-hidden': 'true', 'stroke-width': 1.9}});
+
+const links = [...document.querySelectorAll('nav a')];
+const sections = links.map(link => byId(link.hash.slice(1)));
+function markSection() {
+  const nearBottom = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
+  const requested = links.findIndex(link => link.hash === location.hash);
+  const atGuide = requested === 1 && sections[1].getBoundingClientRect().top >= 90;
+  const current = nearBottom && atGuide ? 1 :
+    nearBottom && (window.scrollY > 1 || requested === 2) ? 2 :
+      sections.reduce((found, section, i) => section.getBoundingClientRect().top <= 110 ? i : found, 0);
+  links.forEach((link,i) => {
+    if (i === current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll', markSection, {passive:true});
+window.addEventListener('resize', markSection);
+window.addEventListener('hashchange', markSection);
+document.querySelectorAll('details').forEach(item => item.addEventListener('toggle',markSection));
+markSection();
