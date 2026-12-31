@@ -7,18 +7,18 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Điều khiển và phản chiếu TV Xiaomi trên Windows và Android. Dùng chuột, bàn phím hoặc cảm ứng để thao tác trực tiếp trên màn hình TV.">
-  <title>MiTV Web · Cài đặt TV Xiaomi</title>
+  <title>Mitun · Cài đặt TV Xiaomi</title>
   <link rel="icon" href="./mitv-icon.png?v=1.7.1">
   <link rel="apple-touch-icon" href="./mitv-icon.png?v=1.7.1">
   <link rel="stylesheet" href="./fonts.css?v=1.7.1">
   <link rel="stylesheet" href="./app.css?v=1.7.1-apps1">
   <script src="./lucide.min.js" defer></script>
-  <script src="./app.js?v=1.7.1-apps1" defer></script>
+  <script src="./app.js?v=1.7.1-mitun1" defer></script>
 </head>
 <body id="overview">
   <header>
     <div class="wrap top">
-      <a href="#overview" class="brand"><img src="./mitv-icon.png?v=1.7.1" alt="" width="34" height="34">MiTV Web <span>v1.7.1</span></a>
+      <a href="#overview" class="brand"><img src="./mitv-icon.png?v=1.7.1" alt="" width="34" height="34">Mitun <span>v1.7.1</span></a>
       <nav aria-label="Điều hướng">
         <a href="#overview" aria-current="location">Tổng quan</a>
         <a href="#guide">Hướng dẫn</a>
@@ -41,7 +41,7 @@
             <a class="button get-app" download="MiTV-Web.exe" href="./MiTV-Web.exe?v=1.7.1"><i data-lucide="download"></i>Tải cho Windows</a>
             <div class="hint"><span id="hint" role="status">Lần đầu, tải và chạy MiTV-Web.exe. Tệp đã có sẵn ADB và scrcpy.</span></div>
             <div class="existing">
-              <span>MiTV Web đang chạy?</span>
+              <span>Mitun đang chạy?</span>
               <a class="button open" id="openLocal" href="http://127.0.0.1:8765/" target="_blank" rel="noopener noreferrer">Mở trang điều khiển<i data-lucide="arrow-up-right"></i></a>
             </div>
           </div>
@@ -69,9 +69,9 @@
           <div class="step">
             <svg viewBox="0 0 64 52" aria-hidden="true"><rect x="5" y="5" width="54" height="42" rx="5"/><path d="M6 16h52M12 11h1m5 0h1"/><path class="accent" d="M29 24l11 7-11 7z"/></svg>
           </div>
-          <h3>Mở MiTV Web</h3>
+          <h3>Mở Mitun</h3>
           <p id="pcStep">Lần đầu, tải và chạy <b>MiTV-Web.exe</b> trên Windows x64. Lần sau, bấm <b>Bắt đầu</b> trên trang này hoặc mở tệp trực tiếp nếu không có Internet.</p>
-          <p id="phoneStep" hidden>Trên điện thoại đã thiết lập, chạm biểu tượng <b>MiTV Web</b> và giữ Termux chạy trong lúc sử dụng.</p>
+          <p id="phoneStep" hidden>Trên điện thoại đã thiết lập, chạm lối tắt điều khiển TV và giữ Termux chạy trong lúc sử dụng.</p>
         </li>
         <li>
           <div class="step">
@@ -90,7 +90,7 @@
           <p>Trên Windows, kết nối TV rồi bật <b>Phản chiếu màn hình</b>. Trong cửa sổ scrcpy, bạn dùng ngay được chuột và bàn phím. Một số ứng dụng TV chỉ nhận phím mũi tên và Enter.</p>
           <p>Để dùng remote trên trang, bật <b>Điều khiển TV</b>. Khi xem <b>Trong web</b>, hãy bật cả hai công tắc rồi nhấp vào hình TV để dùng chuột và bàn phím.</p>
           <p>Để gõ tiếng Việt, chọn ô nhập trên TV rồi mở <b>Bàn phím</b>. Thao tác dán dùng bộ nhớ tạm của TV. Tránh dán mật khẩu. Khi TV chỉ hỗ trợ ADB cơ bản, hãy dùng chữ không dấu và thao tác một ngón.</p>
-          <p>Điều khiển trên trang tự tắt khi rời mục Tổng quan. Cửa sổ scrcpy riêng tiếp tục hoạt động cho tới khi bạn đóng cửa sổ, tắt phản chiếu hoặc thoát MiTV Web.</p>
+          <p>Điều khiển trên trang tự tắt khi rời mục Tổng quan. Cửa sổ scrcpy riêng tiếp tục hoạt động cho tới khi bạn đóng cửa sổ, tắt phản chiếu hoặc thoát Mitun.</p>
         </details>
         <details id="mirrorHelp">
           <summary><i data-lucide="monitor-play"></i>Phản chiếu màn hình và chỉnh chất lượng hình ảnh<i data-lucide="chevron-down"></i></summary>
@@ -101,21 +101,21 @@
         </details>
         <details id="openingHelp">
           <summary><i data-lucide="circle-help"></i>Không mở được trang điều khiển?<i data-lucide="chevron-down"></i></summary>
-          <p><b>Trên Windows</b>, nhấp vào biểu tượng MiTV Web cạnh đồng hồ hoặc chọn <b>Mở trang điều khiển</b> nếu ứng dụng đang chạy.</p>
-          <p>Sau khi tải <b>MiTV-Web.exe</b>, bạn có thể mở tệp và điều khiển, phản chiếu TV qua cùng mạng Wi-Fi mà không cần Internet, kể cả lần đầu. Khi cài đặt, MiTV Web cần Internet để tải các tệp APK và tài nguyên TV còn thiếu.</p>
+          <p><b>Trên Windows</b>, nhấp vào biểu tượng Mi cạnh đồng hồ hoặc chọn <b>Mở trang điều khiển</b> nếu ứng dụng đang chạy.</p>
+          <p>Sau khi tải <b>MiTV-Web.exe</b>, bạn có thể mở tệp và điều khiển, phản chiếu TV qua cùng mạng Wi-Fi mà không cần Internet, kể cả lần đầu. Khi cài đặt, Mitun cần Internet để tải các tệp APK và tài nguyên TV còn thiếu.</p>
           <p>Nếu nút <b>Bắt đầu</b> chưa mở được ứng dụng, hãy tải và chạy bản Windows mới nhất. Nếu đang dùng bản cũ, đợi tác vụ hoàn tất rồi thoát bản cũ trước khi mở bản mới.</p>
-          <p>Ứng dụng tự thiết lập liên kết cho tài khoản Windows hiện tại. Để gỡ liên kết, nhấp chuột phải vào biểu tượng MiTV Web cạnh đồng hồ rồi chọn <b>Gỡ liên kết với website</b>.</p>
-          <p><b>Android.</b> Mở lại lối tắt MiTV Web và giữ Termux chạy. Nếu điện thoại chưa có lối tắt, liên hệ <a href="tel:0969589297">Vann Cuong</a> để được hướng dẫn thiết lập.</p>
+          <p>Ứng dụng tự thiết lập liên kết cho tài khoản Windows hiện tại. Để gỡ liên kết, nhấp chuột phải vào biểu tượng Mi cạnh đồng hồ rồi chọn <b>Gỡ liên kết với website</b>.</p>
+          <p><b>Android.</b> Mở lại lối tắt điều khiển TV và giữ Termux chạy. Nếu điện thoại chưa có lối tắt, liên hệ <a href="tel:0969589297">Vann Cuong</a> để được hướng dẫn thiết lập.</p>
         </details>
         <details id="versionHelp">
           <summary><i data-lucide="info"></i>Thông tin bản Windows<i data-lucide="chevron-down"></i></summary>
-          <p>MiTV Web là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Giao diện sử dụng biểu tượng Mi và phông chữ <a href="https://hyperos.mi.com/font/en/download/" rel="noopener noreferrer">MiSans Latin</a> của Xiaomi. Bản Windows x64 này chưa có chữ ký số.</p>
+          <p>Mitun là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Giao diện sử dụng biểu tượng Mi và phông chữ <a href="https://hyperos.mi.com/font/en/download/" rel="noopener noreferrer">MiSans Latin</a> của Xiaomi. Bản Windows x64 này chưa có chữ ký số.</p>
           <p>Tệp <b>MiTV-Web.exe</b> chứa ADB 37.0.4 và scrcpy 5.2. Bạn chỉ cần tải một tệp để dùng trên Windows.</p>
           <p>SHA-256 của bản 1.7.1<br><code>65D728840938FBBC046D51F38943FAEDDFFA74C4F79CD52210DBEA5BF2372777</code></p>
         </details>
       </div>
     </section>
   </main>
-  <footer><div class="wrap"><span>MiTV Web v1.7.1 · Vann Cuong</span><span>Công cụ cộng đồng, phát triển độc lập với Xiaomi.</span></div></footer>
+  <footer><div class="wrap"><span>Mitun v1.7.1 · Vann Cuong</span><span>Công cụ cộng đồng, phát triển độc lập với Xiaomi.</span></div></footer>
 </body>
 </html>

@@ -1,45 +1,45 @@
-# MiTV Web 1.7.1
+# Mitun 1.7.1
 
-[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Ứng dụng cho TV](https://vanncuong97.github.io/mitv-web/apps.html) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.7.1)
+[Trang Mitun](https://vanncuong97.github.io/mitv-web/) · [Ứng dụng cho TV](https://vanncuong97.github.io/mitv-web/apps.html) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.7.1)
 
-MiTV Web là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Bạn chọn TV và xác nhận các tác vụ trong trang điều khiển trên máy của mình.
+Mitun là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Bạn chọn TV và xác nhận các tác vụ trong trang điều khiển trên máy của mình.
 
 ## Dùng trên Windows khi không có Internet
 
 Tệp `MiTV-Web.exe` đã có sẵn ADB và scrcpy. Sau khi tải về, bạn có thể mở tệp trực tiếp để điều khiển và phản chiếu TV qua cùng mạng Wi-Fi mà không cần Internet, kể cả lần đầu.
 
-Các tệp APK và tài nguyên TV như hình nền và cấu hình Projectivy được tải riêng khi cần. Trước khi dùng ở nơi không có Internet, hãy mở mục **Tài nguyên** và tải đủ các tệp cần cho tác vụ cài đặt. MiTV Web dùng lại các tệp hợp lệ trong `%USERPROFILE%\mi_data`.
+Các tệp APK và tài nguyên TV như hình nền và cấu hình Projectivy được tải riêng khi cần. Trước khi dùng ở nơi không có Internet, hãy mở mục **Tài nguyên** và tải đủ các tệp cần cho tác vụ cài đặt. Mitun dùng lại các tệp hợp lệ trong `%USERPROFILE%\mi_data`.
 
 ## Mở từ website trên Windows
 
 1. **Lần đầu** · Chọn **Tải cho Windows** rồi chạy `MiTV-Web.exe` trên Windows x64. Ứng dụng lưu một bản trong thư mục riêng của tài khoản Windows và đăng ký liên kết mở từ website. Không cần quyền quản trị.
-2. **Những lần sau** · Truy cập [MiTV Web](https://vanncuong97.github.io/mitv-web/), bấm **Bắt đầu** rồi xác nhận mở ứng dụng nếu trình duyệt hỏi. Bạn có thể thoát ứng dụng sau khi dùng. MiTV Web không tự chạy khi đăng nhập Windows.
-3. **Khi ứng dụng đang chạy** · Chọn **Mở trang điều khiển** trên cùng máy hoặc nhấp vào biểu tượng MiTV Web cạnh đồng hồ.
+2. **Những lần sau** · Truy cập [Mitun](https://vanncuong97.github.io/mitv-web/), bấm **Bắt đầu** rồi xác nhận mở ứng dụng nếu trình duyệt hỏi. Bạn có thể thoát ứng dụng sau khi dùng. Mitun không tự chạy khi đăng nhập Windows.
+3. **Khi ứng dụng đang chạy** · Chọn **Mở trang điều khiển** trên cùng máy hoặc nhấp vào biểu tượng Mi cạnh đồng hồ.
 
-Nếu nút **Bắt đầu** chưa hoạt động, hãy tải và chạy bản Windows mới nhất. Để gỡ liên kết, nhấp chuột phải vào biểu tượng MiTV Web cạnh đồng hồ rồi chọn **Gỡ liên kết với website**.
+Nếu nút **Bắt đầu** chưa hoạt động, hãy tải và chạy bản Windows mới nhất. Để gỡ liên kết, nhấp chuột phải vào biểu tượng Mi cạnh đồng hồ rồi chọn **Gỡ liên kết với website**.
 
 ## Kết nối TV Xiaomi
 
 1. Kết nối máy tính hoặc điện thoại với cùng mạng Wi-Fi của TV. Bật gỡ lỗi ADB trên TV.
-2. Trên Windows, mở MiTV Web như hướng dẫn ở trên. Trên điện thoại Android đã thiết lập, chạm lối tắt **MiTV Web** và giữ Termux chạy.
+2. Trên Windows, mở Mitun như hướng dẫn ở trên. Trên điện thoại Android đã thiết lập, chạm lối tắt điều khiển TV và giữ Termux chạy.
 3. Nếu trình duyệt chưa tự mở, chọn **Mở trang điều khiển** trên cùng thiết bị. Chọn **Tìm TV** hoặc nhập IP. Nhấn **Cho phép** trên TV khi được hỏi.
 4. Kiểm tra tên TV, địa chỉ IP và các tác vụ trước khi xác nhận. Khi chọn cả hai bước đầu, MiTV kiểm tra tài nguyên, tắt ứng dụng gốc rồi cài và xác minh Projectivy Launcher. Giữ TV và mạng hoạt động đến khi hoàn tất. Nếu chỉ tắt ứng dụng gốc hoặc cài Projectivy không thành công, TV có thể mất màn hình chính.
 
-Khi nâng cấp, đợi tác vụ hoàn tất rồi thoát phiên bản cũ trước khi mở bản mới. Trên Windows, nhấp chuột phải vào biểu tượng MiTV Web cạnh đồng hồ rồi chọn **Thoát MiTV Web**.
+Khi nâng cấp, đợi tác vụ hoàn tất rồi thoát phiên bản cũ trước khi mở bản mới. Trên Windows, nhấp chuột phải vào biểu tượng Mi cạnh đồng hồ rồi chọn mục thoát ứng dụng.
 
 ## Điều khiển TV
 
-Trên Windows, kết nối TV rồi bật **Phản chiếu màn hình** để dùng chuột và bàn phím trong cửa sổ scrcpy riêng. Bật **Điều khiển TV** nếu muốn dùng thêm remote trên trang. Nếu chọn **Trong web**, bật cả hai công tắc để thao tác trên hình TV. Khi bắt đầu cài đặt, MiTV Web dừng điều khiển và đóng cửa sổ scrcpy riêng.
+Trên Windows, kết nối TV rồi bật **Phản chiếu màn hình** để dùng chuột và bàn phím trong cửa sổ scrcpy riêng. Bật **Điều khiển TV** nếu muốn dùng thêm remote trên trang. Nếu chọn **Trong web**, bật cả hai công tắc để thao tác trên hình TV. Khi bắt đầu cài đặt, Mitun dừng điều khiển và đóng cửa sổ scrcpy riêng.
 
 - Các phím điều hướng, OK, Home, Quay lại, Menu, âm lượng, chuyển kênh và phát nội dung dùng được cả khi không truyền hình ảnh. Chọn **Thêm phím** để xem phím số và các chức năng bổ sung.
 - Trong khung xem trên web, chuột phải quay lại, chuột giữa về trang chủ. Dùng Alt + K để mở bàn phím và Alt + F để xem toàn màn hình. Nếu ứng dụng TV hỗ trợ, có thể chụm hai ngón hoặc giữ Ctrl và kéo để thu phóng.
-- Chọn ô nhập trên TV rồi dùng **Bàn phím** để gửi chữ có dấu. Thao tác dán sẽ thay đổi bộ nhớ tạm của TV. Không dán mật khẩu. MiTV Web không tự đồng bộ bộ nhớ tạm.
-- MiTV Web dùng [scrcpy-server 5.2](https://github.com/Genymobile/scrcpy/releases/tag/v5.2) của Genymobile, phân phối nguyên bản theo [Apache 2.0](https://github.com/Genymobile/scrcpy/blob/v5.2/LICENSE). Khi bật điều khiển hoặc phản chiếu từ Windows, công cụ chuyển thành phần này tới thư mục tạm trên TV qua ADB. Khi tắt, công cụ đóng kết nối và dọn tệp tạm nếu còn liên lạc với TV.
-- Nếu TV không chạy được scrcpy, MiTV Web chuyển sang ADB cơ bản, hỗ trợ phím, thao tác một ngón và văn bản không dấu. Chức năng thực tế tùy TV và ứng dụng đang mở.
+- Chọn ô nhập trên TV rồi dùng **Bàn phím** để gửi chữ có dấu. Thao tác dán sẽ thay đổi bộ nhớ tạm của TV. Không dán mật khẩu. Mitun không tự đồng bộ bộ nhớ tạm.
+- Mitun dùng [scrcpy-server 5.2](https://github.com/Genymobile/scrcpy/releases/tag/v5.2) của Genymobile, phân phối nguyên bản theo [Apache 2.0](https://github.com/Genymobile/scrcpy/blob/v5.2/LICENSE). Khi bật điều khiển hoặc phản chiếu từ Windows, công cụ chuyển thành phần này tới thư mục tạm trên TV qua ADB. Khi tắt, công cụ đóng kết nối và dọn tệp tạm nếu còn liên lạc với TV.
+- Nếu TV không chạy được scrcpy, Mitun chuyển sang ADB cơ bản, hỗ trợ phím, thao tác một ngón và văn bản không dấu. Chức năng thực tế tùy TV và ứng dụng đang mở.
 
 ## Phản chiếu màn hình
 
-**Cửa sổ scrcpy** là lựa chọn mặc định trên Windows. Kéo thanh tiêu đề để di chuyển, kéo viền để đổi kích thước. Chuyển tab hoặc đóng trình duyệt vẫn giữ cửa sổ. Bấm dấu X, tắt phản chiếu hoặc thoát MiTV Web để dừng.
+**Cửa sổ scrcpy** là lựa chọn mặc định trên Windows. Kéo thanh tiêu đề để di chuyển, kéo viền để đổi kích thước. Chuyển tab hoặc đóng trình duyệt vẫn giữ cửa sổ. Bấm dấu X, tắt phản chiếu hoặc thoát Mitun để dừng.
 
 **Trong web** hiển thị TV ngay trong trang. Nếu không nhận được video, ứng dụng thử cập nhật từng ảnh. Khi chuyển tab hoặc rời Tổng quan, khung hình và điều khiển trên trang tự tắt.
 
