@@ -50,21 +50,32 @@ header { background:#fff; border-bottom:1px solid var(--line) }
 .intro { width:54% }
 h1 { letter-spacing:-.049em; line-height:1.15; font-size:clamp(33px,4.1vw,52px); font-weight:760 }
 .intro p { margin-top:15px; max-width:455px; font-size:17px; line-height:1.65; color:#435166 }
-.actions { display:flex; gap:12px; margin:29px 0 14px }
+.actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:26px }
 .button {
   justify-content:center; font-weight:640; letter-spacing:-.15px;
   min-height:50px; padding:0 20px; border-radius:12px; background:#fff;
   border:1px solid #d9dce2; box-shadow:0 2px 3px #17244308;
 }
 .button:hover { background:#fafbfd; border-color:#b9c2cf }
-body:not(.phone) .get-app,.phone .open {
-  color:#fff; background:var(--accent); border-color:#da500c;
+.start,.phone .open {
+  color:#fff; background:#c94706; border-color:#bc4205;
   box-shadow:inset 0 1px #ffffff30,0 3px 6px #b1471317;
 }
-body:not(.phone) .get-app:hover,.phone .open:hover { background:#c94404 }
+.start { min-width:148px }
+.start[hidden],.phone .existing span { display:none }
+.start:hover,.phone .open:hover { background:#b43c04 }
+.phone .existing { display:contents }
 .phone .open { order:-1 }
-.hint { color:#5a6270; font-size:13px; gap:7px }
-.hint svg { width:15px; height:15px }
+.hint,.existing { width:100%; color:#525e70; font-size:13px; gap:7px }
+.hint { align-items:flex-start; max-width:458px; flex-basis:100% }
+.hint svg { width:15px; height:15px; margin-top:3px }
+.existing { display:flex; align-items:center; flex-wrap:wrap; row-gap:2px }
+body:not(.phone) .open {
+  padding:0; min-height:0; gap:2px; background:none; border:none;
+  border-radius:3px; box-shadow:none; font-size:inherit; color:#aa3905;
+}
+body:not(.phone) .open svg { width:15px; height:15px }
+body:not(.phone) .open:hover { text-decoration:underline; text-underline-offset:3px }
 .guide,details { background:white; border:1px solid var(--line); border-radius:20px; box-shadow:0 2px 4px #13243c03 }
 .guide { padding:26px 3.4% 33px }
 h2 { font-size:23px; font-weight:700; letter-spacing:-.75px }
@@ -118,8 +129,8 @@ footer { color:#68758a; font-size:13px; padding:20px 3px 26px }
   .intro { width:100%; text-align:center }
   h1 { font-size:clamp(28px,7.4vw,37px) }
   .intro p { margin:10px auto 0; max-width:425px; font-size:14px }
-  .actions { justify-content:center; margin:19px auto 12px; gap:9px }
-  .hint { font-size:12px; justify-content:center; line-height:1.5 }
+  .actions { justify-content:center; margin-top:19px; gap:9px }
+  .hint,.existing { font-size:12px; justify-content:center; line-height:1.5 }
   .hint svg { display:none }
   .guide { padding:20px 22px 24px; border-radius:17px }
   h2 { font-size:20px }
@@ -141,9 +152,9 @@ footer { color:#68758a; font-size:13px; padding:20px 3px 26px }
   .heading { display:block }
   .platform { margin-top:12px }
   .platform button { flex:1 }
-  .actions { flex-direction:column }
+  .actions { flex-direction:column; align-items:stretch }
   .button { min-height:46px; font-size:15px }
-  .hint { max-width:280px; margin:auto }
+  .hint { flex-basis:auto; max-width:280px; margin:auto }
 }
 @media(max-width:375px) {
   .wrap { width:calc(100% - 22px) }
