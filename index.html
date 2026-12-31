@@ -10,14 +10,14 @@
   <title>MiTV Web · Cài đặt TV Xiaomi</title>
   <link rel="icon" href="./mitv-icon.png">
   <link rel="stylesheet" href="./fonts.css">
-  <link rel="stylesheet" href="./app.css?v=1.6.1">
+  <link rel="stylesheet" href="./app.css?v=1.7.0">
   <script src="./lucide.min.js" defer></script>
-  <script src="./app.js?v=1.6.1" defer></script>
+  <script src="./app.js?v=1.7.0" defer></script>
 </head>
 <body>
   <header>
     <div class="wrap top">
-      <div class="brand"><img src="./mitv-icon.png" alt="" width="38" height="38">MiTV Web <span>v1.6.1</span></div>
+      <div class="brand"><img src="./mitv-icon.png" alt="" width="38" height="38">MiTV Web <span>v1.7.0</span></div>
       <a class="hotline" href="tel:0969589297"><i data-lucide="phone"></i><span>Vann Cuong</span>0969 589 297</a>
     </div>
   </header>
@@ -29,8 +29,8 @@
         <p>Điều khiển TV bằng chuột, bàn phím hoặc cảm ứng. Phản chiếu màn hình, cài ứng dụng và Việt hóa TV.</p>
         <div class="actions">
           <a class="button start" id="startApp" href="mitvweb://open/" aria-describedby="hint"><i data-lucide="play"></i>Bắt đầu</a>
-          <a class="button get-app" download="MiTV-Web.exe" href="./MiTV-Web.exe?v=1.6.1"><i data-lucide="download"></i>Tải cho Windows</a>
-          <div class="hint"><i data-lucide="info"></i><span id="hint" role="status">Lần đầu trên máy này, hãy tải và chạy MiTV-Web.exe một lần.</span></div>
+          <a class="button get-app" download="MiTV-Web.exe" href="./MiTV-Web.exe?v=1.7.0"><i data-lucide="download"></i>Tải cho Windows</a>
+          <div class="hint"><i data-lucide="info"></i><span id="hint" role="status">Lần đầu, tải và chạy MiTV-Web.exe. Tệp đã có sẵn ADB và scrcpy.</span></div>
           <div class="existing">
             <span>MiTV Web đang chạy?</span>
             <a class="button open" id="openLocal" href="http://127.0.0.1:8765/" target="_blank" rel="noopener noreferrer">Mở trang điều khiển<i data-lucide="arrow-up-right"></i></a>
@@ -55,7 +55,7 @@
         <li aria-live="polite">
           <div class="step"><i data-lucide="app-window"></i></div>
           <h3>Mở MiTV Web</h3>
-          <p id="pcStep">Lần đầu, tải và chạy <b>MiTV-Web.exe</b> trên Windows x64. Lần sau, bấm <b>Bắt đầu</b> trên trang này và xác nhận mở ứng dụng nếu được hỏi.</p>
+          <p id="pcStep">Lần đầu, tải và chạy <b>MiTV-Web.exe</b> trên Windows x64. Lần sau, bấm <b>Bắt đầu</b> trên trang này hoặc mở tệp trực tiếp nếu không có Internet.</p>
           <p id="phoneStep" hidden>Trên điện thoại đã thiết lập, chạm biểu tượng <b>MiTV Web</b> và giữ Termux chạy trong lúc sử dụng.</p>
         </li>
         <li>
@@ -74,18 +74,26 @@
     </details>
     <details id="mirrorHelp">
       <summary><i data-lucide="monitor-play"></i>Phản chiếu màn hình và chỉnh chất lượng hình ảnh<i data-lucide="chevron-down"></i></summary>
-      <p>Windows mặc định dùng cửa sổ scrcpy riêng. Lần đầu bật, MiTV Web tải khoảng 12 MB từ Genymobile. Kéo thanh tiêu đề để di chuyển, kéo viền để đổi kích thước. Đóng bằng dấu X hoặc tắt <b>Phản chiếu màn hình</b>.</p>
+      <p>Trên Windows, hình TV mặc định hiện trong cửa sổ scrcpy riêng. Kéo thanh tiêu đề để di chuyển, kéo viền để đổi kích thước. Đóng bằng dấu X hoặc tắt <b>Phản chiếu màn hình</b>.</p>
       <p>Mở <b>Hình ảnh</b> để giữ mặc định scrcpy hoặc tùy chỉnh độ phân giải, FPS và tốc độ bit. Bấm <b>Áp dụng</b> để mở lại cửa sổ với cấu hình mới.</p>
       <p>Nếu muốn xem ngay trên trang, chọn <b>Trong web</b> trước khi bật. Nếu không phát được video, trang sẽ thử cập nhật từng ảnh. Cả hai chế độ chỉ truyền hình ảnh, không kèm âm thanh.</p>
+      <p>scrcpy sử dụng FFmpeg và libusb theo giấy phép LGPL. <a href="./MiTV-sources.zip" download>Tải mã nguồn và giấy phép</a> nếu bạn cần xem hoặc biên dịch các thư viện này.</p>
     </details>
     <details id="openingHelp">
       <summary><i data-lucide="circle-help"></i>Không mở được trang điều khiển?<i data-lucide="chevron-down"></i></summary>
-      <p><b>Windows.</b> Nếu thấy biểu tượng MiTV Web cạnh đồng hồ, bấm vào đó hoặc chọn <b>Mở trang điều khiển</b> trên máy này. Nếu thiếu ADB, MiTV Web sẽ hỏi trước khi tải.</p>
+      <p><b>Trên Windows</b>, nhấp vào biểu tượng MiTV Web cạnh đồng hồ hoặc chọn <b>Mở trang điều khiển</b> nếu ứng dụng đang chạy.</p>
+      <p>Sau khi tải <b>MiTV-Web.exe</b>, bạn có thể mở tệp và điều khiển, phản chiếu TV qua cùng mạng Wi-Fi mà không cần Internet, kể cả lần đầu. Khi cài đặt, MiTV Web cần Internet để tải các tệp APK và tài nguyên TV còn thiếu.</p>
       <p>Nếu nút <b>Bắt đầu</b> chưa mở được ứng dụng, hãy tải và chạy bản Windows mới nhất. Nếu đang dùng bản cũ, đợi tác vụ hoàn tất rồi thoát bản cũ trước khi mở bản mới.</p>
       <p>Ứng dụng tự thiết lập liên kết cho tài khoản Windows hiện tại. Để gỡ liên kết, nhấp chuột phải vào biểu tượng MiTV Web cạnh đồng hồ rồi chọn <b>Gỡ liên kết với website</b>.</p>
       <p><b>Android.</b> Mở lại lối tắt MiTV Web và giữ Termux chạy. Nếu điện thoại chưa có lối tắt, liên hệ <a href="tel:0969589297">Vann Cuong</a> để được hướng dẫn thiết lập.</p>
     </details>
+    <details id="versionHelp">
+      <summary><i data-lucide="info"></i>Thông tin bản Windows<i data-lucide="chevron-down"></i></summary>
+      <p>MiTV Web là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Biểu tượng Mi thuộc về Xiaomi. Bản Windows x64 này chưa có chữ ký số.</p>
+      <p>Tệp <b>MiTV-Web.exe</b> chứa ADB 37.0.4 và scrcpy 5.2. Bạn chỉ cần tải một tệp để dùng trên Windows.</p>
+      <p>SHA-256 của bản 1.7.0<br><code>A8AC706F98DA30FE415268BDA74587A86337C4EFAAC4AE79885475A95F96D9F1</code></p>
+    </details>
   </main>
-  <footer class="wrap"><span>MiTV Web v1.6.1</span><span>Windows x64 · 15,2 MB</span></footer>
+  <footer class="wrap"><span>MiTV Web v1.7.0</span><span>Windows x64 · 23,9 MB</span></footer>
 </body>
 </html>

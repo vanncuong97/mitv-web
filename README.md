@@ -1,8 +1,14 @@
-# MiTV Web 1.6.1
+# MiTV Web 1.7.0
 
-[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.6.1)
+[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.7.0)
 
-Trên Windows, bấm **Bắt đầu** trên trang web để mở MiTV Web sau lần thiết lập đầu tiên. Bạn chọn TV và xác nhận các tác vụ trong trang điều khiển trên máy của mình.
+MiTV Web là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Bạn chọn TV và xác nhận các tác vụ trong trang điều khiển trên máy của mình.
+
+## Dùng trên Windows khi không có Internet
+
+Tệp `MiTV-Web.exe` đã có sẵn ADB và scrcpy. Sau khi tải về, bạn có thể mở tệp trực tiếp để điều khiển và phản chiếu TV qua cùng mạng Wi-Fi mà không cần Internet, kể cả lần đầu.
+
+Các tệp APK và tài nguyên TV như hình nền và cấu hình Projectivy được tải riêng khi cần. Trước khi dùng ở nơi không có Internet, hãy mở mục **Tài nguyên** và tải đủ các tệp cần cho tác vụ cài đặt. MiTV Web dùng lại các tệp hợp lệ trong `%USERPROFILE%\mi_data`.
 
 ## Mở từ website trên Windows
 
@@ -15,7 +21,7 @@ Nếu nút **Bắt đầu** chưa hoạt động, hãy tải và chạy bản Wi
 ## Kết nối TV Xiaomi
 
 1. Kết nối máy tính hoặc điện thoại với cùng mạng Wi-Fi của TV. Bật gỡ lỗi ADB trên TV.
-2. Trên Windows, mở MiTV Web như hướng dẫn ở trên. Nếu máy thiếu ADB, ứng dụng sẽ hỏi trước khi tải [Platform-Tools của Google](https://developer.android.com/tools/releases/platform-tools). Trên điện thoại Android đã thiết lập, chạm lối tắt **MiTV Web** và giữ Termux chạy.
+2. Trên Windows, mở MiTV Web như hướng dẫn ở trên. Trên điện thoại Android đã thiết lập, chạm lối tắt **MiTV Web** và giữ Termux chạy.
 3. Nếu trình duyệt chưa tự mở, chọn **Mở trang điều khiển** trên cùng thiết bị. Chọn **Tìm TV** hoặc nhập IP. Nhấn **Cho phép** trên TV khi được hỏi.
 4. Kiểm tra tên TV, địa chỉ IP và các tác vụ trước khi xác nhận. Khi chọn cả hai bước đầu, MiTV kiểm tra tài nguyên, tắt ứng dụng gốc rồi cài và xác minh Projectivy Launcher. Giữ TV và mạng hoạt động đến khi hoàn tất. Nếu chỉ tắt ứng dụng gốc hoặc cài Projectivy không thành công, TV có thể mất màn hình chính.
 
@@ -33,7 +39,7 @@ Trên Windows, kết nối TV rồi bật **Phản chiếu màn hình** để d�
 
 ## Phản chiếu màn hình
 
-**Cửa sổ scrcpy** là lựa chọn mặc định trên Windows. Lần đầu bật, ứng dụng tải [scrcpy cho Windows](https://github.com/Genymobile/scrcpy/releases/tag/v5.2) từ Genymobile (khoảng 12 MB), kiểm tra tệp và lưu cho lần sau. Kéo thanh tiêu đề để di chuyển, kéo viền để đổi kích thước. Chuyển tab hoặc đóng trình duyệt vẫn giữ cửa sổ. Bấm dấu X, tắt phản chiếu hoặc thoát MiTV Web để dừng.
+**Cửa sổ scrcpy** là lựa chọn mặc định trên Windows. Kéo thanh tiêu đề để di chuyển, kéo viền để đổi kích thước. Chuyển tab hoặc đóng trình duyệt vẫn giữ cửa sổ. Bấm dấu X, tắt phản chiếu hoặc thoát MiTV Web để dừng.
 
 **Trong web** hiển thị TV ngay trong trang. Nếu không nhận được video, ứng dụng thử cập nhật từng ảnh. Khi chuyển tab hoặc rời Tổng quan, khung hình và điều khiển trên trang tự tắt.
 
@@ -49,12 +55,18 @@ Có thể chọn riêng các mức từ 480p đến 4K, 15 đến 60 FPS và 1 �
 
 Ứng dụng chỉ truyền hình ảnh về thiết bị đang điều khiển, không thu âm hay lưu bản ghi. Một số nội dung được bảo vệ có thể hiện màu đen. Khi đổi TV, bạn cần bật lại công tắc nếu muốn xem tiếp.
 
+## Thư viện và giấy phép
+
+Ứng dụng Windows sử dụng ADB 37.0.4, scrcpy 5.2, FFmpeg và libusb. Mở **Giấy phép phần mềm** từ biểu tượng gần đồng hồ để xem thông tin bản quyền. Có thể [tải mã nguồn scrcpy và các thư viện](https://vanncuong97.github.io/mitv-web/MiTV-sources.zip) riêng. Người sử dụng chỉ cần tệp EXE.
+
+Biểu tượng Mi thuộc về Xiaomi. [Nguồn biểu tượng](https://commons.wikimedia.org/wiki/File:Xiaomi_logo_%282021-%29.svg).
+
 ## Kiểm tra bản tải xuống
 
-Bản Windows 1.6.1 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
+Bản Windows 1.7.0 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
 
 ```
-DE8BBFCFDE2875F9207C66D5A46F943B576C7B299BB4C8B27A0754A60C818A20
+A8AC706F98DA30FE415268BDA74587A86337C4EFAAC4AE79885475A95F96D9F1
 ```
 
 Vann Cuong · 0969 589 297

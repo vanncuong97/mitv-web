@@ -105,6 +105,7 @@ summary svg:last-child { margin-left:auto }
 details[open] summary svg:last-child { transform:rotate(180deg) }
 details p { margin:0 5% 12px }
 details p:last-child { margin-bottom:22px }
+details code { overflow-wrap:anywhere; font-size:13px }
 footer { color:#68758a; font-size:13px; padding:20px 3px 26px }
 @media(max-width:1040px) {
   .wrap { width:94% }
