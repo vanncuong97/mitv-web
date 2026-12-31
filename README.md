@@ -1,6 +1,6 @@
-# MiTV Web 1.6.0
+# MiTV Web 1.6.1
 
-[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.6.0)
+[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.6.1)
 
 Trên Windows, bấm **Bắt đầu** trên trang web để mở MiTV Web sau lần thiết lập đầu tiên. Bạn chọn TV và xác nhận các tác vụ trong trang điều khiển trên máy của mình.
 
@@ -17,7 +17,7 @@ Nếu nút **Bắt đầu** chưa hoạt động, hãy tải và chạy bản Wi
 1. Kết nối máy tính hoặc điện thoại với cùng mạng Wi-Fi của TV. Bật gỡ lỗi ADB trên TV.
 2. Trên Windows, mở MiTV Web như hướng dẫn ở trên. Nếu máy thiếu ADB, ứng dụng sẽ hỏi trước khi tải [Platform-Tools của Google](https://developer.android.com/tools/releases/platform-tools). Trên điện thoại Android đã thiết lập, chạm lối tắt **MiTV Web** và giữ Termux chạy.
 3. Nếu trình duyệt chưa tự mở, chọn **Mở trang điều khiển** trên cùng thiết bị. Chọn **Tìm TV** hoặc nhập IP. Nhấn **Cho phép** trên TV khi được hỏi.
-4. Kiểm tra tên TV, địa chỉ IP và các tác vụ trước khi xác nhận cài đặt. Các tác vụ có thể thay đổi màn hình chính, tắt ứng dụng gốc hoặc khởi động lại TV.
+4. Kiểm tra tên TV, địa chỉ IP và các tác vụ trước khi xác nhận. Khi chọn cả hai bước đầu, MiTV kiểm tra tài nguyên, tắt ứng dụng gốc rồi cài và xác minh Projectivy Launcher. Giữ TV và mạng hoạt động đến khi hoàn tất. Nếu chỉ tắt ứng dụng gốc hoặc cài Projectivy không thành công, TV có thể mất màn hình chính.
 
 Khi nâng cấp, đợi tác vụ hoàn tất rồi thoát phiên bản cũ trước khi mở bản mới. Trên Windows, nhấp chuột phải vào biểu tượng MiTV Web cạnh đồng hồ rồi chọn **Thoát MiTV Web**.
 
@@ -51,10 +51,10 @@ Có thể chọn riêng các mức từ 480p đến 4K, 15 đến 60 FPS và 1 �
 
 ## Kiểm tra bản tải xuống
 
-Bản Windows 1.6.0 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
+Bản Windows 1.6.1 chưa có chữ ký số. Mã SHA-256 của `MiTV-Web.exe` là
 
 ```
-02A2C2E0205D42E443A4DC97BFC2ADF6753711F9211F00C49C367D1B622F1E6B
+DE8BBFCFDE2875F9207C66D5A46F943B576C7B299BB4C8B27A0754A60C818A20
 ```
 
 Vann Cuong · 0969 589 297
