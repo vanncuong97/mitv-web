@@ -1,6 +1,6 @@
 # MiTV Web 1.7.1
 
-[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.7.1)
+[Trang MiTV Web](https://vanncuong97.github.io/mitv-web/) · [Ứng dụng cho TV](https://vanncuong97.github.io/mitv-web/apps.html) · [Tải ứng dụng Windows x64](https://vanncuong97.github.io/mitv-web/MiTV-Web.exe?v=1.7.1)
 
 MiTV Web là công cụ cộng đồng do Vann Cuong phát triển độc lập với Xiaomi. Bạn chọn TV và xác nhận các tác vụ trong trang điều khiển trên máy của mình.
 

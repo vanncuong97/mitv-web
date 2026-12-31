@@ -25,7 +25,7 @@ byId('windows').addEventListener('click', () => showGuide(false));
 showGuide(/Android/i.test(navigator.userAgent));
 window.lucide?.createIcons({attrs: {'aria-hidden': 'true', 'stroke-width': 1.9}});
 
-const links = [...document.querySelectorAll('nav a')];
+const links = [...document.querySelectorAll('nav a[href^="#"]')];
 const sections = links.map(link => byId(link.hash.slice(1)));
 function markSection() {
   const nearBottom = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 3;
